@@ -308,6 +308,14 @@
       "scenarioAgent": true
     },
     {
+      "name": "scenario-rigging",
+      "description": "Use when a 3D character or object must be rigged, skinned, animated, or retargeted through the Scenario MCP: auto-rig a humanoid, quadruped, creature, or mechanical object, engine skeleton or finger bones, custom skeleton, stock clips, text to motion, video to motion, in-place or looping clips, export for Unreal, Unity, Blender, Maya, or Roblox, or choosing between a rigging member and a 3D builder. Keywords: rig, skeleton, skin weights, mocap, retarget, 3d23d.",
+      "group": "Game art and 3D",
+      "path": "skills/scenario-rigging",
+      "expert": false,
+      "scenarioAgent": true
+    },
+    {
       "name": "scenario-video",
       "description": "Use when generating or editing video on Scenario via MCP: text-to-video, a music video from a song, image-to-video (still animation, frame anchors), motion prompting, lipsync and talking avatars, dubbing a clip, video upscale to 4K, prompt-based editing, trim, split, concat, extend, reframe, resize, background removal, frame or audio extraction, long video jobs, or a clip over a duration limit. Keywords: txt2video, img2video, video2video, audio2video, I2V, T2V, V2V, localization.",
       "group": "Video and audio",
@@ -432,6 +440,22 @@
       "description": "Use when a video needs its spoken words on screen through Scenario via MCP: burned-in styled captions for a TikTok, Reels, or Shorts cut, ad captions for sound-off feeds, YouTube subtitles, an SRT sidecar, transcription of a clip's audio, captions translated into another language, karaoke or word-by-word styles, or restyling and correcting an existing transcript. Keywords: captions, subtitles, SRT, transcribe, karaoke, word-by-word, burn in, closed captions, translate video, caption style.",
       "group": "Video and audio",
       "path": "skills/scenario-caption-studio",
+      "expert": false,
+      "scenarioAgent": true
+    },
+    {
+      "name": "scenario-lipsync-avatars",
+      "description": "Use when making a person, character or animal speak or sing from speech on Scenario via MCP: a talking avatar from one portrait and a voice track or typed script, new speech on existing footage, a translated talking video, or a talking cutout. Keywords: lipsync, talking head, dubbing, OmniHuman, Creatify Aurora, Kling AI Avatar, HeyGen Avatar, Talking Photo, Video Translate, Sync-3, React-1, Descript, VEED Fabric, PixVerse, MiniMax, P-Video Avatar.",
+      "group": "Video and audio",
+      "path": "skills/scenario-lipsync-avatars",
+      "expert": false,
+      "scenarioAgent": true
+    },
+    {
+      "name": "scenario-descript",
+      "description": "Use when changing what a person says in an existing video on Scenario via MCP with Descript Lipsync: dubbing a talking clip into another language from a finished voice track, rewriting a line, fixing a take, or making someone sing, with the mouth redrawn and the rest of the clip kept. Keywords: Descript Lipsync 2.5, lip sync, dubbing, re-voice, sync mode, replace speech.",
+      "group": "Video and audio",
+      "path": "skills/scenario-descript",
       "expert": false,
       "scenarioAgent": true
     },
@@ -876,6 +900,14 @@
       "scenarioAgent": true
     },
     {
+      "name": "scenario-mischief",
+      "description": "Use when generating video with TBC's Mischief models on Scenario via MCP, or deciding whether a low-cost video model is good enough for a shot: animating a face or eye close-up, a flat 2D illustration, a calm slow-moving scene, or a slow transition between a start and an end image. Also use when a Mischief clip morphs, warps, comes back cropped, or sounds bad. Keywords: Mischief 1, Mischief 2, TBC, The Biological Computing Co, I2V, T2V, cheap, affordable, budget video.",
+      "group": "Video model families",
+      "path": "skills/scenario-mischief",
+      "expert": false,
+      "scenarioAgent": true
+    },
+    {
       "name": "scenario-magi",
       "description": "Use when generating video with Sand AI's MAGI models (MAGI-2) on Scenario via MCP: 4 to 30 second clips from a timed shot script, cuts that land on cue, spoken lines, exact on-screen text, a first and last frame, tagged image, video and audio references, a blockout or playblast turned into finished shots, game ads from an asset kit, or a job blocked by the content checker. Keywords: MAGI, MAGI 2, Sand AI, T2V, I2V, R2V, multi-shot, timed prompt, long video, dialogue, native audio.",
       "group": "Video model families",
@@ -1080,6 +1112,78 @@
       "description": "Use when generating navigable 3D worlds or Gaussian splat scenes on Scenario via MCP: text-to-world, image-to-world, a 360 panorama or skybox turned into a walkable splat, multi-view photos or a video walkthrough reconstructed as a splat, or one object photo to splat. Keywords: World Labs Marble 1.1, 1.1 Plus, 1.0 Draft, Hunyuan World, HY World, image-to-skybox, skybox-to-splat, multiview-to-splat, TripoSplat, gaussian splatting, 3DGS, spz, world generation, explorable scene, VR.",
       "group": "3D model families",
       "path": "skills/scenario-3d-worlds",
+      "expert": false,
+      "scenarioAgent": true
+    },
+    {
+      "name": "scenario-3d-builder",
+      "description": "Use when building, editing or rigging a 3D model with Scenario's 3D builder models via MCP: a model with named parts, bones and clips from text or 1 to 8 images, editing a GLB or FBX by instruction (recolor, reshape, split, retopologize, decimate, add a clip), rigging a character, creature, prop or machine by instruction, or picking a build effort. Keywords: GPT-6.3 Astra 3D, Opus 3D 5.6, Claude Fable 5.2 3D, Kimi K3.1 Pro 3D, Astra Rigging, Opus Rigging, sceneFile, buildEffort.",
+      "group": "3D model families",
+      "path": "skills/scenario-3d-builder",
+      "expert": false,
+      "scenarioAgent": true
+    },
+    {
+      "name": "scenario-hunyuan-3d",
+      "description": "Use when turning images into 3D meshes or finishing a mesh with Tencent Hunyuan 3D models on Scenario via MCP: image-to-3D from one image or eight named views, low-poly meshes to a triangle budget, geometry-only or PBR output, 8K textures, retopology, UV unwrapping, splitting a mesh into parts, texturing a mesh from a reference image. Keywords: Hunyuan 3D, Hy3D 3.6, 3.1 Pro, Multiview, Polygen Flash 3.0, Hy Polygen, Hunyuan 3D Texture 3.6, UV 3.0, Hy3D Part, GLB.",
+      "group": "3D model families",
+      "path": "skills/scenario-hunyuan-3d",
+      "expert": false,
+      "scenarioAgent": true
+    },
+    {
+      "name": "scenario-tripo",
+      "description": "Use when creating or processing 3D assets with Tripo models on Scenario via MCP: image-to-3D from one image or front, left, back, right views, text-to-3D, a low-poly mesh built to a face budget, quad topology, dense meshes for print or render, retexturing a mesh from a prompt or image, retopology, UV unwrap, splitting a mesh into parts, LEGO or voxel restyle, rigging a biped or creature with a preset clip. Keywords: Tripo P2, 3.1, H3.5, Smart Low Poly, PBR, delight, GLB, FBX.",
+      "group": "3D model families",
+      "path": "skills/scenario-tripo",
+      "expert": false,
+      "scenarioAgent": true
+    },
+    {
+      "name": "scenario-trellis",
+      "description": "Use when turning one image into a textured 3D mesh, or retexturing an existing mesh from a reference image, with Trellis models on Scenario via MCP: single-image image-to-3D with no prompt, dense detailed geometry, form, geometry and texture sampler settings, face count target, texture size, seed variants, texture variants or a new look on the same geometry. Keywords: Trellis 2, TRELLIS.2, Microsoft, Trellis 2 Retexture, img23d, 3d23d, image to 3D, retexture, GLB.",
+      "group": "3D model families",
+      "path": "skills/scenario-trellis",
+      "expert": false,
+      "scenarioAgent": true
+    },
+    {
+      "name": "scenario-sam-3d",
+      "description": "Use when lifting 3D out of a single photo with Meta's SAM 3D models on Scenario via MCP: reconstructing chosen objects from a scene photo as separate meshes, selecting them by noun phrase, mask, points or boxes, recovering a full-body human mesh in the pose held in the photo, or placing the body and an object from the same photo into one scene at matching scale. Keywords: SAM 3D, SAM3D Objects, SAM3D Human Body, SAM3D Align, img23d, 3d23d, photo to 3D, human mesh recovery, pose.",
+      "group": "3D model families",
+      "path": "skills/scenario-sam-3d",
+      "expert": false,
+      "scenarioAgent": true
+    },
+    {
+      "name": "scenario-sperid",
+      "description": "Use when turning one image into a 3D asset with Sperid Labs Idol models on Scenario via MCP: a Gaussian splat of a single object, a textured mesh from one image, roughness and metallic maps, a rigged character or creature with skeleton and skin weights, built-in walk, run, jump or idle loops in the same run, or choosing between Idol, Idol Max and Idol Max Turbo. Keywords: Sperid Labs, Idol, Idol Max, Idol Max Turbo, img23d, image to 3D, object splat, auto-rig, animated GLB, PBR.",
+      "group": "3D model families",
+      "path": "skills/scenario-sperid",
+      "expert": false,
+      "scenarioAgent": true
+    },
+    {
+      "name": "scenario-cartwheel",
+      "description": "Use when animating or rigging a 3D humanoid character with Cartwheel models on Scenario via MCP: text to motion from a short action prompt, markerless motion capture from one video, facial capture, up to four performers, auto-rigging an uploaded FBX, GLB, or OBJ mesh, building a rigged character from one image, looping or in-place game clips, fixed hand pose or face expression, or exports for Blender, Maya, Unreal, or Roblox. Keywords: Cartwheel, mocap, txt23d, video23d, auto-rig.",
+      "group": "3D model families",
+      "path": "skills/scenario-cartwheel",
+      "expert": false,
+      "scenarioAgent": true
+    },
+    {
+      "name": "scenario-uthana",
+      "description": "Use when animating or rigging a 3D humanoid character with Uthana models on Scenario via MCP: text to motion from a body-directed prompt, full, Lite, or Mini tier, markerless motion capture from one video of one person, applying the motion to an uploaded mesh auto-rigged in the same run, animation-only output without a character mesh, or auto-rigging a biped character. Keywords: Uthana Text to Motion 3.0, 3.0 Lite, 3.0 Mini, Video to Motion 3.0, Character Rigging, mocap, txt23d, video23d.",
+      "group": "3D model families",
+      "path": "skills/scenario-uthana",
+      "expert": false,
+      "scenarioAgent": true
+    },
+    {
+      "name": "scenario-viggle-3d",
+      "description": "Use when making 3D character animation data or a rigged splat character with Viggle 3D models on Scenario via MCP: text to motion from a short movement prompt, markerless motion capture from a video, skeletal animation as GLB or FBX on a Mixamo or MetaHuman skeleton for retargeting in Blender, Maya, Unreal, or Unity, or a rigged Gaussian splat character from one full-body image. Keywords: Viggle Character 3D, Text to Motion, Video to Motion 3D, mocap, vsplat, joint set.",
+      "group": "3D model families",
+      "path": "skills/scenario-viggle-3d",
       "expert": false,
       "scenarioAgent": true
     },
@@ -1365,7 +1469,7 @@
     },
     {
       "name": "scenario-unreal-expert",
-      "description": "Use when an agent drives Unreal Engine 5.8 on a Mac for any task: Editor Python (the unreal module), headless UnrealEditor-Cmd -run=pythonscript jobs, Epic's Unreal MCP server, the Remote Control API, console commands and cvars; when a script breaks on 5.8 (EditorLevelLibrary, Remote Control calls refused, Substrate materials black, MRQ presets); when a level, material, shot or build must be judged by numbers and a screenshot before it is called done; or when a brief must go to the right scenario-unreal-* specialist.",
+      "description": "Use when an agent drives Unreal Engine 5.9 (or 5.8) on a Mac for any task: editing a project through Epic's Unreal MCP toolsets (list_toolsets, describe_toolsets, describe_tools, call_tool, execute_python), Editor Python in a headless or open editor, Remote Control, console commands and cvars; when a call or script written for 5.8 breaks on 5.9 (Toolset not found, describe_toolset or ProgrammaticToolset gone, renamed tools, slowTaskInProgress), or a 5.8 script fails (execute_tool_script has no unreal module, EditorLevelLibrary, Substrate materials black); when an offscreen editor exits at launch (missing Metal Toolchain); when work must be judged by numbers and a screenshot before it is called done; when generated assets must land in a project; or when a brief must go to the right scenario-unreal-* specialist. Works with Epic's own skills.",
       "group": "Expert tools: Unreal Engine",
       "path": "skills/game-engines/unreal/scenario-unreal-expert",
       "expert": true,
@@ -1373,15 +1477,31 @@
     },
     {
       "name": "scenario-unreal-animation",
-      "description": "Use when a UE5 task involves characters in motion: \"import FBX from Maya\" with a skeleton, \"retarget animations\", IK Rig, IK Retargeter, feet sinking or floating after retarget, mocap cleanup, Motion Matching, Pose Search, Choosers, GASP, state machine vs motion matching, root motion, offset root bone, foot IK, Control Rig, Animation Blueprint cost, \"animation is expensive\", budget allocator, URO, MetaHuman LODs, ML Deformer, cloth.",
+      "description": "Use when an Unreal Engine 5.9 task (5.8 too) involves characters in motion: \"import FBX from Maya\" with a skeleton, \"retarget animations\", IK Rig, IK Retargeter, batch retarget, feet sinking or floating after retarget, mocap cleanup, sockets, physics assets and ragdoll bodies, Control Rig assets, keying a Control Rig in Sequencer or editing an AnimGraph through Epic's Unreal MCP, hand-keyed AnimSequences, montages and notifies from Python, Motion Matching, Pose Search, Choosers, GASP, state machine vs motion matching, root motion, offset root bone, foot IK, Animation Blueprint cost, \"animation is expensive\", budget allocator, URO, MetaHuman LODs, ML Deformer, cloth.",
       "group": "Expert tools: Unreal Engine",
       "path": "skills/game-engines/unreal/scenario-unreal-animation",
       "expert": true,
       "scenarioAgent": false
     },
     {
+      "name": "scenario-unreal-buildings",
+      "description": "Use when a building for Unreal Engine must be made from data instead of placed by hand, in any style: a house to enter and furnish, a church, tower, bridge, mill, harbor, crypt or ruin. Builds the style sheet from one sentence (Gothic, Tunisian, Japanese) and the project's profile (body, camera, fights or none), draws the plan and rooms, says what bears, checks, keys and lays the pieces, lights the rooms. Also when a room renders black or is lit from nowhere, pieces float, a building is inside out, a player falls at the head of a stair or is trapped, a camera hits every wall, neighbors look copied or do not match, or layings and renders take hours. For stone, vaults, glass, statues use scenario-unreal-stone; for wood, roofs, doors, windows, hearths, ships scenario-unreal-timber; for age, breaks, ruin and growth scenario-unreal-ruins; for streets, plots and a whole site scenario-unreal-sites; for terrain scenario-unreal-cartography.",
+      "group": "Expert tools: Unreal Engine",
+      "path": "skills/game-engines/unreal/scenario-unreal-buildings",
+      "expert": true,
+      "scenarioAgent": false
+    },
+    {
+      "name": "scenario-unreal-cartography",
+      "description": "Use when creating or revising maps and natural environments for Unreal Engine, from a single region to an open world. Covers terrain, water, routes, biome boundaries, settlements, multilingual maps and layer exports. For a city map, use it for the overall setting, footprint and approaches. Streets, plots and the composition of a place: scenario-unreal-sites. Buildings: scenario-unreal-buildings.",
+      "group": "Expert tools: Unreal Engine",
+      "path": "skills/game-engines/unreal/scenario-unreal-cartography",
+      "expert": true,
+      "scenarioAgent": false
+    },
+    {
       "name": "scenario-unreal-cinematics",
-      "description": "Use when making a trailer, cutscene, cinematic or short film in Unreal Engine 5.8 with Sequencer: shot lists, master and shot sequences, cameras, lenses, depth of field, camera cuts, spawnables, character animation in shots, per-shot lighting, Movie Render Graph or Movie Render Queue EXR renders, \"render darker than the viewport\", \"first frames pop\", \"last frame missing\", ACES or OCIO to DaVinci Resolve, the 180-degree rule, Sequencer Python, or reviewing a cut.",
+      "description": "Use when making a trailer, cutscene, cinematic or short film in Unreal Engine 5.9 (5.8 too) with Sequencer: shot lists, master and shot sequences, cameras, lenses, depth of field, camera cuts, spawnables, character animation in shots, per-shot lighting, Movie Render Graph or Movie Render Queue EXR renders, \"render darker than the viewport\", \"first frames pop\", \"last frame missing\", ACES or OCIO to DaVinci Resolve, the 180-degree rule, Sequencer Python or Epic's Unreal MCP (AddActors with no open sequence, a camera path that plays only half the keyed distance, a camera cut with no camera, eased camera moves that keep facing a point), or reviewing a cut.",
       "group": "Expert tools: Unreal Engine",
       "path": "skills/game-engines/unreal/scenario-unreal-cinematics",
       "expert": true,
@@ -1389,7 +1509,7 @@
     },
     {
       "name": "scenario-unreal-gameplay",
-      "description": "Use when building or debugging UE5 gameplay: a character with double jump or dash, abilities with cooldowns, enemy AI that patrols, chases and attacks, a health bar or HUD; choosing Blueprint vs C++, GAS or not, StateTree vs Behavior Tree, EQS or Mass; setting up Enhanced Input, Common UI or UMG; replication, RepNotify, save games, World Partition state; \"Blueprints are slow\", Tick, casts and hard references; \"ability won't activate\", \"enemy ignores the player\"; or writing automated gameplay tests with injected input.",
+      "description": "Use when building or debugging Unreal Engine 5.9 (or 5.8) gameplay: a character with double jump or dash, abilities with cooldowns, enemy AI that patrols, chases and attacks, a health bar or HUD; Blueprint graphs as text through Epic's MCP server, UMG widgets, data tables, gameplay tags, Gameplay Effects, building a StateTree or Behavior Tree, PIE and automation tests from an agent; choosing Blueprint vs C++, GAS or not, StateTree vs Behavior Tree; Enhanced Input, replication, save games; \"Blueprints are slow\", Tick, casts and hard references; \"ability won't activate\", \"enemy ignores the player\"; or gameplay tests with injected input.",
       "group": "Expert tools: Unreal Engine",
       "path": "skills/game-engines/unreal/scenario-unreal-gameplay",
       "expert": true,
@@ -1397,7 +1517,7 @@
     },
     {
       "name": "scenario-unreal-lighting-rendering",
-      "description": "Use when lighting or rendering in Unreal Engine 5.8: physical light units and exposure (EV100, lux, lumens), Lumen GI and reflections, MegaLights, virtual shadow maps, sky, fog and clouds, post process and color grading, the path tracer, or Movie Render Graph stills. Triggers: \"Lumen is noisy\", \"MegaLights noise\", \"the interior is too dark\", \"light leaks\", neon signs, a night or dusk scene, \"fireflies\", \"path tracer vs Lumen\", \"render a still\", EXR settings.",
+      "description": "Use when lighting or rendering in Unreal Engine 5.9 (or 5.8): physical light units and exposure (EV100, lux, lumens), a sun, sunset or dusk rig, Lumen GI and reflections, MegaLights, virtual shadow maps, sky, fog and clouds, a generated or HDRI sky as sky light cubemap, post process and color grading, the path tracer, or Movie Render Graph stills, by Python or through Epic's MCP toolsets. Triggers: \"the frame is white\" or black, \"exposure does not match the sun\", \"Lumen is noisy\", \"MegaLights noise\", \"the interior is too dark\", \"light leaks\", neon signs, \"fireflies\", \"path tracer vs Lumen\", \"render a still\", EXR settings. Also when a light property set through MCP fails or reads back wrong, a cvar name is unsure, or a frame must be measured rather than eyeballed.",
       "group": "Expert tools: Unreal Engine",
       "path": "skills/game-engines/unreal/scenario-unreal-lighting-rendering",
       "expert": true,
@@ -1405,7 +1525,7 @@
     },
     {
       "name": "scenario-unreal-materials",
-      "description": "Use when a UE5 task involves materials or textures: a master material and instances for a kit, Substrate or legacy, Blendable vs Adaptive GBuffer, glass, emissive screens, decals, edge wear and dirt, landscape layers and RVT, toon or cel shading, \"too many shaders\" or shader permutations, static switches, usage flags, texture compression (BC7, normal maps, ORM packing, sRGB), texture memory, or \"is this material expensive\".",
+      "description": "Use when an Unreal Engine 5.9 (or 5.8) task involves materials or textures: a master material and instances for a kit, Substrate or legacy, Blendable vs Adaptive GBuffer, glass, emissive screens, decals, edge wear and dirt, landscape layers and RVT, toon or cel shading, \"too many shaders\" or shader permutations, static switches, usage flags, texture compression (BC7, normal maps, ORM packing, sRGB), texture memory, or \"is this material expensive\". Also when a material compiles headless but renders the default material, a texture parameter breaks the compile, a Substrate material renders black, or a MaterialToolset, MaterialInstanceToolset, MaterialTools or MaterialInstanceTools call needs its exact arguments.",
       "group": "Expert tools: Unreal Engine",
       "path": "skills/game-engines/unreal/scenario-unreal-materials",
       "expert": true,
@@ -1413,7 +1533,7 @@
     },
     {
       "name": "scenario-unreal-performance",
-      "description": "Use when an Unreal Engine 5.8 project misses its frame rate or stutters: \"optimize to 60 fps\", \"we run at 38 fps\", CPU or GPU bound, game or render thread too long, hitches, traversal or shader stutter (PSO), GC spikes, camera-cut spikes, Lumen, Nanite, VSM, ray tracing, foliage, crowds or Niagara too expensive, async compute, stat unit, ProfileGPU, Unreal Insights, TraceQuery, snapshothitches, scalability and device profiles, dynamic resolution and TSR, streaming budgets, or proving a fix with before and after captures.",
+      "description": "Use when an Unreal Engine 5.9 (or 5.8) project misses its frame rate or stutters: \"optimize to 60 fps\", \"we run at 38 fps\", CPU or GPU bound, game or render thread too long, hitches, traversal or shader stutter (PSO), GC spikes, camera-cut spikes, Lumen, Nanite, VSM, ray tracing, shadowed lights, foliage, crowds or Niagara too expensive, too many actors or draw calls, oversized or uncompressed textures, missing LODs, async compute, stat unit, CSV profiler, ProfileGPU, Unreal Insights traces read from the command line, snapshothitches, scalability and device profiles, dynamic resolution and TSR, streaming budgets, performance audits and fixes through Epic's MCP toolsets, or proving a fix with before and after captures.",
       "group": "Expert tools: Unreal Engine",
       "path": "skills/game-engines/unreal/scenario-unreal-performance",
       "expert": true,
@@ -1421,15 +1541,39 @@
     },
     {
       "name": "scenario-unreal-pipeline-automation",
-      "description": "Use when importing FBX, USD, OBJ or glTF from Maya, ZBrush or Blender into Unreal Engine 5.8 in bulk or reimporting changed files, writing Editor Python tools, Interchange pipelines or import presets, enforcing naming conventions, assigning material instances by script, setting Nanite, collision and LODs per asset class, writing data validators or automation tests, fixing redirectors, or cooking and packaging from the command line (BuildCookRun, RunUAT, CI, Perforce). Also when a scripted import ignores its settings or names, a Python validator never runs, or a Mac build will not package.",
+      "description": "Use when importing FBX, USD, OBJ, glTF or GLB from Maya, ZBrush, Blender or an AI generator (Scenario MCP) into Unreal Engine 5.9 or 5.8, in bulk or as changed files; importing generated PNG maps, HDR or EXR skies and audio; writing Editor Python tools, Interchange pipelines or import presets; naming conventions; material instances by script; Nanite, collision and LODs per asset class; data validators or automation tests; redirectors; cooking and packaging from the command line (BuildCookRun, RunUAT, CI, Perforce). Also when a scripted import ignores its settings or names, a GLB splits into several meshes, a sky imports as a normal map or a normal map as color, a .glb is refused, a commandlet returns -1 for LODs or collision, a Python validator never runs, a failing Python test passes, or a Mac build will not package.",
       "group": "Expert tools: Unreal Engine",
       "path": "skills/game-engines/unreal/scenario-unreal-pipeline-automation",
       "expert": true,
       "scenarioAgent": false
     },
     {
+      "name": "scenario-unreal-ruins",
+      "description": "Use when a building made for Unreal Engine must show its years, in any style, matter or climate: from lived in and swept, through worn and abandoned, to a ruin nature takes back. Broken walls, gables and vaults, lost facings, fallen roofs, rubble heaps, sagging ridges, leaning walls, slipped slates, melted earth walls, gray wood, moss, ivy, saplings in the cracks. Also when a building looks too new or too clean, every wall is equally ruined, a broken wall steps like a staircase, a gable has battlements, heaps are cones of cubes, stones or ivy hang in the air, every buttress has the same hole, grass grows through a floor in use or closes a door, green is spread like a texture or cannot be seen from 20 m. For the sound building use scenario-unreal-buildings (plan, checks, laying), scenario-unreal-stone and scenario-unreal-timber (the pieces and how each breaks); for why a place was abandoned and its composition scenario-unreal-sites; for terrain scenario-unreal-cartography.",
+      "group": "Expert tools: Unreal Engine",
+      "path": "skills/game-engines/unreal/scenario-unreal-ruins",
+      "expert": true,
+      "scenarioAgent": false
+    },
+    {
+      "name": "scenario-unreal-sites",
+      "description": "Use when a place of several buildings must be composed for Unreal Engine before anything is built: a village, a town with its streets, plots and wall, a camp, a ruin, a harbor, a mine, a temple precinct, an underground complex, or the ranked list of places a region needs. Covers why a place stands there, its history, levels, ways, views, one discovery, room for the body, the camera and a fight (a configuration, off for a film or a visit), and the walk in gray volumes, offline then in the engine. Also when a site reads as boxes on a lawn, streets are dead straight, a landmark looks small, every ruin tells the same story, the camera hits every wall, a fight has no room, a player is trapped or leaves by the way he came, a wall can be jumped, or a plan must be judged before money goes into stone. Terrain and rivers: scenario-unreal-cartography. The buildings: scenario-unreal-buildings. Breaks, heaps, plants: scenario-unreal-ruins.",
+      "group": "Expert tools: Unreal Engine",
+      "path": "skills/game-engines/unreal/scenario-unreal-sites",
+      "expert": true,
+      "scenarioAgent": false
+    },
+    {
+      "name": "scenario-unreal-timber",
+      "description": "Use when anything of wood, or any roof, must be built for Unreal Engine as real pieces, in any style: a timber house from one sentence, a log or half-timbered house, stave or board walls, a barn, camp or palisade; floors, trusses, joints; a roof of slate, stone, shingle, thatch, tile, boards or turf with its eaves, ridge, valleys, gutters, snow; doors, windows, stairs; hearth, stove, smoke; a wooden ship, winding drum, trestle or log crib. Also when wood looks like wax or plastic, beams float, end in the air or poke through, a roof reads as a slab or a ruled drawing, dots of sun show under slates, a line of light runs under the eave, patches or stripes show from afar, broken boards look like cut paper, a room is dark behind its panes, or one more house costs as much as the first. For the plan, style sheet, checks and laying use scenario-unreal-buildings; walls, arches and stacks of stone scenario-unreal-stone; streets and plots scenario-unreal-sites; decay and ruins scenario-unreal-ruins.",
+      "group": "Expert tools: Unreal Engine",
+      "path": "skills/game-engines/unreal/scenario-unreal-timber",
+      "expert": true,
+      "scenarioAgent": false
+    },
+    {
       "name": "scenario-unreal-vfx",
-      "description": "Use when a UE5 task involves Niagara or Chaos destruction: a Niagara fireball, projectile trail, impact explosion, muzzle flash, spell, smoke, sparks, debris, Niagara fluids or flipbooks; \"Niagara is too expensive\", stat NiagaraOverview, Effect Types, pooling, Data Channels, lightweight emitters, VFX scalability; judging an effect's readability, value, color, timing, white blowout or strobing; or a wall that shatters, geometry collection fracture, Dataflow, damage thresholds, floating chunks, debris cost, Chaos Visual Debugger.",
+      "description": "Use when an Unreal Engine 5.9 (or 5.8) task involves Niagara or Chaos destruction: a Niagara fireball, projectile trail, impact explosion, muzzle flash, spell, smoke, sparks, debris, Niagara fluids or flipbooks; building or editing a Niagara system through Epic's Unreal MCP (NiagaraToolset_System, SetStackInputData, user parameters, stack issues) or Python; \"Niagara is too expensive\", stat NiagaraOverview, Effect Types, pooling, Data Channels, lightweight emitters, VFX scalability; judging an effect's readability, value, color, timing, white blowout or strobing; capturing an effect at fixed ages; or a wall that shatters, geometry collection fracture, Dataflow, damage thresholds, floating chunks, debris cost, Chaos Visual Debugger.",
       "group": "Expert tools: Unreal Engine",
       "path": "skills/game-engines/unreal/scenario-unreal-vfx",
       "expert": true,
@@ -1437,7 +1581,7 @@
     },
     {
       "name": "scenario-unreal-world-building",
-      "description": "Use when building or fixing an Unreal Engine 5 level or open world: World Partition, OFPA, Data Layers, Level Instances, Packed Level Actors, HLOD, landscape size, heightmap import or clipping, edit layers, terrain material rules, foliage and grass, a PCG forest or rock scatter, runtime GPU grass, Nanite and tessellation choices, modular kits, a river or village, streaming pop-in, cells not loading, landscape black spots, \"PCG shows nothing in the editor\", or a world too heavy to hand to lighting.",
+      "description": "Use when building or fixing an Unreal Engine 5.9 or 5.8 level or open world: World Partition, OFPA, Data Layers, Level Instances, Packed Level Actors, HLOD, landscape size, heightmap import or clipping, edit layers, terrain material rules, foliage and grass, a PCG forest or rock scatter, runtime GPU grass, Nanite and tessellation choices, modular kits, a river or village, streaming pop-in, cells not loading, landscape black spots, \"PCG shows nothing in the editor\", a world too heavy to hand to lighting, or repeated geometry (pillars, posts, fences, walls with gates) that must come out with the right count and positions, built as instanced meshes and audited from the level, by Python or through Epic's MCP scene, actor, primitive and PCG toolsets.",
       "group": "Expert tools: Unreal Engine",
       "path": "skills/game-engines/unreal/scenario-unreal-world-building",
       "expert": true,

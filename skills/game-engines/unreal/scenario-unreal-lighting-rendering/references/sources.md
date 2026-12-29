@@ -25,6 +25,7 @@ the timestamps worth opening. Notes live in `notes/lighting/`, `notes/rendering/
 | Virtual Shadow Maps                                                                                | Epic documentation                                                                                                                             | 5.8         | https://dev.epicgames.com/documentation/en-us/unreal-engine/virtual-shadow-maps-in-unreal-engine                                 | caching and invalidation, SMRT, stats, Apple Silicon M2+                                                     | Caching, Shadow Projection, Stats, Supported Platforms                                                 |
 | Sky Atmosphere, Exponential Height Fog, Volumetric Fog, Volumetric Clouds                          | Epic documentation                                                                                                                             | 5.8         | https://dev.epicgames.com/documentation/en-us/unreal-engine/sky-atmosphere-component-in-unreal-engine                            | physical sun and moon, fog wiring, volumetric fog costs, cinematic sky recipe                                | Additional Notes, Artistic Direction, Achieving Cinematic Quality                                      |
 | Physical Lighting Units, Auto Exposure, Post Process, Filmic Tonemapper, OpenColorIO               | Epic documentation                                                                                                                             | 5.8         | https://dev.epicgames.com/documentation/en-us/unreal-engine/using-physical-lighting-units-in-unreal-engine                       | unit conversions, exposure math, local exposure, grading order                                               | Point Spot and Rect Lights, Manual Algorithm, Local Exposure, Workflow for Good Color Correction       |
+| Directional Lights                                                                                 | Epic documentation                                                                                                                             | 5.9         | https://dev.epicgames.com/documentation/en-us/unreal-engine/directional-lights-in-unreal-engine                                  | Intensity is the sunlight above the atmosphere once Atmosphere Sun Light is on                               | Atmosphere and Cloud                                                                                   |
 | Path Tracer                                                                                        | Epic documentation                                                                                                                             | 5.8         | https://dev.epicgames.com/documentation/en-us/unreal-engine/path-tracer-in-unreal-engine                                         | MRQ sample rules, denoisers, sky handling, glass, fireflies, FAQ                                             | Using the Path Tracer with MRQ, Limitations, Reference Atmosphere, Reducing Firefly Artifacts          |
 | Movie Render Pipeline, MRG Nodes, Cinematic Rendering Image Quality                                | Epic documentation                                                                                                                             | 5.8         | https://dev.epicgames.com/documentation/en-us/unreal-engine/movie-render-graph-nodes-in-unreal-engine                            | node names, per-job vs per-layer, warm-ups, game overrides, tiling limits                                    | Globals, Anti-Aliasing, Game Overrides, High Resolution                                                |
 | MRQ Command Line Rendering and MRG Scripting                                                       | Epic documentation (5.8 pages, 5.7 Python reference)                                                                                           | 5.8         | https://dev.epicgames.com/documentation/en-us/unreal-engine/using-command-line-rendering-with-move-render-queue-in-unreal-engine | the confirmed Python surface for jobs, variables, callbacks; the shot as the farm unit                       | Modifying User Exposed Parameters, Callbacks, Movie Graph Traversal                                    |
@@ -33,15 +34,34 @@ the timestamps worth opening. Notes live in `notes/lighting/`, `notes/rendering/
 ## Revision history
 
 - 2026-09-24 v2 (refactor after blind grade `tests/grading/U3_grade.md`; v1 kept in
-  `skills/_versions/unreal-lighting-rendering v1 2026-09-24/`): taught the grade's "missing from
-  both" items from the same sources (path tracer doc and Faucher X5zVhc5ahl0 for emissive double
-  counting, albedo and the glass recipe; Campbell BKaAzhMHJZ0 for the Lumen-only emissive boost and
-  local-light VSM invalidation; Lumen doc for Emissive Light Source, Max Lumen Mesh Cards and the
-  5.8 exposure-range warning; Faucher 0GYyHDuaPcg, 1LfiYtKDsac, BGoaPyfZlYg and 1e6oOiKh91U for
-  glossy direct light, fixture shapes, Scattering Distribution, lighting-channel cheats, the chrome
-  ball first and split room shells; Oakley rX0wZZxpB-U for ambient first and "the promise of more";
-  MRG doc and Comly for Game Overrides; MegaLights doc for alpha-masked casters) as stance, gates,
-  lint checks in `ue_light.py` with offline tests, procedures P2 to P13b and rubric rows A8, C10,
-  C11; corrected the HDRIBackdrop fix (`r.PathTracing.VisibleLights 2` shows a Sky Light cubemap and
-  does nothing under Reference Atmosphere); performance budgets and profiling left to
+  `skills/_versions/scenario-unreal-lighting-rendering v1 2026-09-24/`): taught the grade's "missing
+  from both" items from the same sources (path tracer doc and Faucher X5zVhc5ahl0 for emissive
+  double counting, albedo and the glass recipe; Campbell BKaAzhMHJZ0 for the Lumen-only emissive
+  boost and local-light VSM invalidation; Lumen doc for Emissive Light Source, Max Lumen Mesh Cards
+  and the 5.8 exposure-range warning; Faucher 0GYyHDuaPcg, 1LfiYtKDsac, BGoaPyfZlYg and 1e6oOiKh91U
+  for glossy direct light, fixture shapes, Scattering Distribution, lighting-channel cheats, the
+  chrome ball first and split room shells; Oakley rX0wZZxpB-U for ambient first and "the promise of
+  more"; MRG doc and Comly for Game Overrides; MegaLights doc for alpha-masked casters) as stance,
+  gates, lint checks in `ue_light.py` with offline tests, procedures P2 to P13b and rubric rows A8,
+  C10, C11; corrected the HDRIBackdrop fix (`r.PathTracing.VisibleLights 2` shows a Sky Light
+  cubemap and does nothing under Reference Atmosphere); performance budgets and profiling left to
   scenario-unreal-performance.
+
+## Verification status (2026-12-28, run on 5.9.0)
+
+macOS 27.3, Apple silicon, offscreen editor, four sessions. Ran: the MCP recipes S1 to S5;
+procedures P0 to P12 (P12's GPU table held no scene in the editor, and the lighting passes in a
+`-game` run) and the P13 audits; the exposure gain, sun transmittance, sunset tint and pre-tonemap
+meter measurements; an interior and an exterior at sun elevations 45, 15 and 5 degrees, looked at;
+the `late_afternoon` and `low_sun` rigs, metered on open ground and on a card facing the sun, one
+frame each looked at. Source and config read: `GameProjectUtils.cpp`, `BaseScalability.ini`,
+`PostProcessEyeAdaptation.cpp`, the MegaLights light complexity view. **[not yet run]** on 5.9: an
+MRG render end to end, path tracer lighting channels, the MegaLights light list with a mouse, a real
+generated panorama's energy.
+
+## Verification status (2026-10-21, run on 5.8.3)
+
+Ran: the MCP recipes (8 of 8); procedures P0 to P14 in an offscreen editor (21 blocks, 0 hard
+failures); the exposure, sun transmittance, sky orientation and pre-tonemap meter measurements; 310
+offline checks. **[not yet run]**: an MRG render end to end, path tracer lighting channels,
+MegaLights views with local lights, a real generated panorama's energy.
